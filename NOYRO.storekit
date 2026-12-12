@@ -1,0 +1,89 @@
+{
+  "identifier": "9DF74661-7AC5-4A25-A378-914A3AA9795E",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "29.99",
+      "familyShareable": false,
+      "internalID": "6846468859",
+      "localizations": [
+        {
+          "description": "Schalte NOYRO Premium dauerhaft mit einem einmaligen Kauf frei.",
+          "displayName": "NOYRO Premium – Lifetime",
+          "locale": "de_DE"
+        },
+        {
+          "description": "Unlock NOYRO Premium permanently with a single purchase.",
+          "displayName": "NOYRO Premium Lifetime",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "de.noyro.focus.lifetime",
+      "referenceName": "NOYRO Lifetime",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_askToBuyEnabled": false,
+    "_failTransactionsEnabled": false,
+    "_locale": "de_DE",
+    "_storefront": "DEU"
+  },
+  "subscriptionGroups": [
+    {
+      "id": "22696671",
+      "localizations": [],
+      "name": "NOYRO Premium",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "2.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "6846470987",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "Wochenrückblick und Markdown-Export.",
+              "displayName": "NOYRO Premium – Monat",
+              "locale": "de_DE"
+            }
+          ],
+          "productID": "de.noyro.focus.monthly",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "NOYRO Premium Monat",
+          "subscriptionGroupID": "22696671",
+          "type": "RecurringSubscription",
+          "winBackOffers": []
+        },
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "19.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "6846471354",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "Wochenrückblick und Markdown-Export.",
+              "displayName": "NOYRO Premium – Jahr",
+              "locale": "de_DE"
+            }
+          ],
+          "productID": "de.noyro.focus.yearly",
+          "recurringSubscriptionPeriod": "P1Y",
+          "referenceName": "NOYRO Premium Jahr",
+          "subscriptionGroupID": "22696671",
+          "type": "RecurringSubscription",
+          "winBackOffers": []
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}

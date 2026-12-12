@@ -1,0 +1,107 @@
+name: NOYRO
+options:
+  deploymentTarget:
+    iOS: "26.0"
+  developmentLanguage: de
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    MARKETING_VERSION: 1.0.0
+    CURRENT_PROJECT_VERSION: 6
+    TARGETED_DEVICE_FAMILY: "1,2"
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
+targets:
+  NOYRO:
+    type: application
+    platform: iOS
+    sources: [App, Shared]
+    configFiles:
+      Debug: Config/Provider.xcconfig
+      Release: Config/Provider.xcconfig
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.noyro.focus
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: Config/App.plist
+      properties:
+        CFBundleDisplayName: NOYRO
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        ITSAppUsesNonExemptEncryption: false
+        NoyroProviderName: "$(NOYRO_PROVIDER_NAME)"
+        NoyroProviderStreet: "$(NOYRO_PROVIDER_STREET)"
+        NoyroProviderCity: "$(NOYRO_PROVIDER_CITY)"
+        NoyroProviderCountry: "$(NOYRO_PROVIDER_COUNTRY)"
+        NoyroPrivacyURL: ""
+        NoyroImprintURL: ""
+        NoyroSupportURL: ""
+        NoyroGoogleClientID: "923295526903-6gnrgoah4asm15b8ade131g63f3dkl00.apps.googleusercontent.com"
+        UIAppFonts: [GoogleSans-Medium.ttf]
+        NoyroTermsURL: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+        CFBundleURLTypes:
+          - CFBundleURLSchemes: [noyro, de.noyro.focus, com.googleusercontent.apps.923295526903-6gnrgoah4asm15b8ade131g63f3dkl00]
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+    entitlements:
+      path: Config/App.entitlements
+      properties:
+        com.apple.developer.applesignin: [Default]
+        com.apple.security.application-groups: [group.de.noyro.focus]
+    dependencies:
+      - target: NoyroWidgets
+        embed: true
+  NoyroWidgets:
+    type: app-extension
+    platform: iOS
+    sources: [Widgets, Shared]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.noyro.focus.widgets
+        SKIP_INSTALL: YES
+        APPLICATION_EXTENSION_API_ONLY: YES
+    info:
+      path: Config/Widgets.plist
+      properties:
+        CFBundleDisplayName: NOYRO
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: Config/Widgets.entitlements
+      properties:
+        com.apple.security.application-groups: [group.de.noyro.focus]
+  NoyroTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - Tests
+      - path: NOYRO.storekit
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.noyro.focus.tests
+        GENERATE_INFOPLIST_FILE: YES
+    dependencies:
+      - target: NOYRO
+fileGroups: [Brand, Docs, README.md]
+schemes:
+  NOYRO:
+    build:
+      targets:
+        NOYRO: all
+    run:
+      config: Debug
+      storeKitConfiguration: NOYRO.storekit
+    test:
+      targets: [NoyroTests]
+    archive:
+      config: Release

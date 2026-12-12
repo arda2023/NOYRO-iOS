@@ -1,0 +1,762 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00B16984A3C0F721FEF9105D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59F86759B5DF1763A101887F /* SettingsView.swift */; };
+		0C018B0F210FCECE26F14A2C /* Plan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ECB9EEA4BDA15942EF6ED72 /* Plan.swift */; };
+		1168DF8F534119C957E960D2 /* GoogleSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FDC8860CF239EB17794DB768 /* GoogleSans-Medium.ttf */; };
+		1D08A91F01D5971810650F6B /* IdentityLogin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 777A75C1A9E2D210B898FE0B /* IdentityLogin.swift */; };
+		1ECF8FA7FA8D88412E137CB4 /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60247C1B17A98CF3E356F517 /* WidgetSnapshot.swift */; };
+		1F10F99D024BC235CCF563C8 /* NOYRO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B3FD24EBAE8F90B9FD301 /* NOYRO.swift */; };
+		26E6EA92A2CF36C5C153D8D2 /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = A07D7A221EFC3F2DC1A7BEE0 /* Design.swift */; };
+		2E932915EAF4D0D15665E911 /* CloudService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6241875A56FE374282664DBA /* CloudService.swift */; };
+		34A96FF5673C82F1A5CA730E /* NoyroStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81CB025B8EE84928E5A5AB0C /* NoyroStore.swift */; };
+		36BC19C8B26C56A9F7BC4AEB /* Shortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C608E0A3D994747E63B381E /* Shortcuts.swift */; };
+		4C5D3A5AA4823C87ED7AC0D8 /* Categories.swift in Sources */ = {isa = PBXBuildFile; fileRef = 605F91A15A01FE832D66DA7C /* Categories.swift */; };
+		620700128EF0DDBC72CFD167 /* Editor.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE3031BD81792A8F7D517881 /* Editor.swift */; };
+		6407EC7A9824B19D5F8CE406 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1A7BCF57A058103B34A2C0C0 /* Assets.xcassets */; };
+		6A866C65316D92CDB109FD7F /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C95BD277BF16D8816F5B174B /* PrivacyInfo.xcprivacy */; };
+		6E5E390ED239835ACA7145B6 /* InboxView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A89568840F52927466E37D34 /* InboxView.swift */; };
+		76A37C3F3EFC60D2F405A627 /* CloudAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 345775FE7062C53E85DA3993 /* CloudAPI.swift */; };
+		7B36504A42FFCDC0209E8A5C /* ReminderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D06DF3889BB782095FA316A /* ReminderService.swift */; };
+		80860F7E4987A44C8DF975B2 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B958578A1DB5C85ADCB9441 /* TodayView.swift */; };
+		86DDAF009BCF8F7CEE1261F2 /* FocusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28C64CE17DDD4D885B658700 /* FocusView.swift */; };
+		92AF7D1890E1AE7997624C48 /* GoogleSans-OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 9A050E94B2BDA22AB4499AE7 /* GoogleSans-OFL.txt */; };
+		994054D6690BA72F5B22B7F2 /* NoyroWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 1CCA8CF20DEB49BABC220D28 /* NoyroWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		9AC6572B2B8860C87B20F410 /* Schedule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EAB42D6883E8AF56F0476B7 /* Schedule.swift */; };
+		A16D4ED16CCF3695AA6F0BFB /* LocalVault.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8FDE93EC5EF76F9511210E5 /* LocalVault.swift */; };
+		A9FF885C24362DDFAEB6F086 /* PurchaseStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92ED8A037F317236C8D60AA0 /* PurchaseStore.swift */; };
+		ACBEB7378EBB1B824A7EC514 /* AppRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ACFA290284DF9BFA4B16D67 /* AppRoute.swift */; };
+		AFFE0CC5DB04FE65A2773A0F /* ReviewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98B3EE1AC4B65E77CD6048CA /* ReviewTests.swift */; };
+		B593C57278C555FD45FA3DE3 /* NoyroWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B4ED41A04C2AC0C17A76AFF /* NoyroWidgets.swift */; };
+		B5A3C55F38D660FF2E4AA0D3 /* CloudKeychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F5A7150C6D873B9F760C528 /* CloudKeychain.swift */; };
+		B906A5CB22D62E483CCE3A7A /* Plan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ECB9EEA4BDA15942EF6ED72 /* Plan.swift */; };
+		C19C1A9B9265225104027946 /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60247C1B17A98CF3E356F517 /* WidgetSnapshot.swift */; };
+		D027ECF336586AC177740D2A /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 0D2DD54C68017E3F83A75396 /* PrivacyInfo.xcprivacy */; };
+		D3794125720B73191BC6D0F7 /* NOYRO.storekit in Resources */ = {isa = PBXBuildFile; fileRef = C15084411D7756A7EBAB2D68 /* NOYRO.storekit */; };
+		D91D71D4BE96F7776242AA78 /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = A07D7A221EFC3F2DC1A7BEE0 /* Design.swift */; };
+		DAE0FA36F22D24D31D1E65EB /* SupabaseProject.swift in Sources */ = {isa = PBXBuildFile; fileRef = 115974E9FA52981E3884E092 /* SupabaseProject.swift */; };
+		DD4399F6474CABB3F90FDF52 /* PremiumView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C510412C04E96760A38C5E /* PremiumView.swift */; };
+		F4AB668F3600077A89854B80 /* NoyroTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1699EA73A108DAAFA3440FB5 /* NoyroTests.swift */; };
+		FBE5FECDBBBB6A0BBA28A741 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87E729720555203B7EC437DB /* Components.swift */; };
+		FF41A82907FA653C498D2458 /* LegalLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EC8B7A79620E5009A6D4F4E /* LegalLinks.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		01105DED97A697E3DB65439A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0C5FD2E6EC40DE4491856419 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4BE9D056050177635C37C8F8;
+			remoteInfo = NOYRO;
+		};
+		874660063BE0F3A3E8AE9A48 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0C5FD2E6EC40DE4491856419 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AAF709AA68798822D0FF9AD0;
+			remoteInfo = NoyroWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		62B0DAABF0ED9776D81F6648 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				994054D6690BA72F5B22B7F2 /* NoyroWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0B958578A1DB5C85ADCB9441 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		0D2DD54C68017E3F83A75396 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		115974E9FA52981E3884E092 /* SupabaseProject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseProject.swift; sourceTree = "<group>"; };
+		1699EA73A108DAAFA3440FB5 /* NoyroTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoyroTests.swift; sourceTree = "<group>"; };
+		1A7BCF57A058103B34A2C0C0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1CCA8CF20DEB49BABC220D28 /* NoyroWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = NoyroWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		28C64CE17DDD4D885B658700 /* FocusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusView.swift; sourceTree = "<group>"; };
+		2EC8B7A79620E5009A6D4F4E /* LegalLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegalLinks.swift; sourceTree = "<group>"; };
+		2ECB9EEA4BDA15942EF6ED72 /* Plan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Plan.swift; sourceTree = "<group>"; };
+		345775FE7062C53E85DA3993 /* CloudAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudAPI.swift; sourceTree = "<group>"; };
+		42C510412C04E96760A38C5E /* PremiumView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PremiumView.swift; sourceTree = "<group>"; };
+		4ACFA290284DF9BFA4B16D67 /* AppRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRoute.swift; sourceTree = "<group>"; };
+		4C608E0A3D994747E63B381E /* Shortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shortcuts.swift; sourceTree = "<group>"; };
+		4F36C86F7B86B43128286AF0 /* Services.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Services.md; sourceTree = "<group>"; };
+		51943B24D0973D6487B74F0B /* NOYRO.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = NOYRO.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		54FD006FB81CD2614DC43596 /* Provider.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Provider.xcconfig; sourceTree = "<group>"; };
+		59F86759B5DF1763A101887F /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		60247C1B17A98CF3E356F517 /* WidgetSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSnapshot.swift; sourceTree = "<group>"; };
+		605F91A15A01FE832D66DA7C /* Categories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Categories.swift; sourceTree = "<group>"; };
+		6241875A56FE374282664DBA /* CloudService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudService.swift; sourceTree = "<group>"; };
+		6A0C8DA2DEDAEFA9EE300431 /* Icon.svg */ = {isa = PBXFileReference; path = Icon.svg; sourceTree = "<group>"; };
+		6D06DF3889BB782095FA316A /* ReminderService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderService.swift; sourceTree = "<group>"; };
+		6DF97C367149D7D6AB797DC5 /* Google-Support.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Google-Support.png"; sourceTree = "<group>"; };
+		6EAB42D6883E8AF56F0476B7 /* Schedule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Schedule.swift; sourceTree = "<group>"; };
+		6F5A7150C6D873B9F760C528 /* CloudKeychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudKeychain.swift; sourceTree = "<group>"; };
+		777A75C1A9E2D210B898FE0B /* IdentityLogin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdentityLogin.swift; sourceTree = "<group>"; };
+		7EA8C6D854D091B3D77BC1EB /* Logo.svg */ = {isa = PBXFileReference; path = Logo.svg; sourceTree = "<group>"; };
+		81CB025B8EE84928E5A5AB0C /* NoyroStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoyroStore.swift; sourceTree = "<group>"; };
+		87E729720555203B7EC437DB /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		8A1B3FD24EBAE8F90B9FD301 /* NOYRO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NOYRO.swift; sourceTree = "<group>"; };
+		92ED8A037F317236C8D60AA0 /* PurchaseStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseStore.swift; sourceTree = "<group>"; };
+		98B3EE1AC4B65E77CD6048CA /* ReviewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewTests.swift; sourceTree = "<group>"; };
+		9A050E94B2BDA22AB4499AE7 /* GoogleSans-OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "GoogleSans-OFL.txt"; sourceTree = "<group>"; };
+		9A31E08D64F6175CAF2B2C1F /* Design.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Design.md; sourceTree = "<group>"; };
+		9B4ED41A04C2AC0C17A76AFF /* NoyroWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoyroWidgets.swift; sourceTree = "<group>"; };
+		9B9A2BB61822B9C9297EF2E7 /* References.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = References.md; sourceTree = "<group>"; };
+		A07D7A221EFC3F2DC1A7BEE0 /* Design.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
+		A4A3C9C12FBE3A41A6546F0B /* Backend.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Backend.md; sourceTree = "<group>"; };
+		A89568840F52927466E37D34 /* InboxView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InboxView.swift; sourceTree = "<group>"; };
+		AA574F2C63AE1C491AF5A67D /* NoyroTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = NoyroTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C15084411D7756A7EBAB2D68 /* NOYRO.storekit */ = {isa = PBXFileReference; path = NOYRO.storekit; sourceTree = "<group>"; };
+		C95BD277BF16D8816F5B174B /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		D48D857B7A094BA41A50D68F /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		DE3031BD81792A8F7D517881 /* Editor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Editor.swift; sourceTree = "<group>"; };
+		DED8911982FDC4F64EEC33BD /* Review.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Review.md; sourceTree = "<group>"; };
+		E8FDE93EC5EF76F9511210E5 /* LocalVault.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalVault.swift; sourceTree = "<group>"; };
+		FDC8860CF239EB17794DB768 /* GoogleSans-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "GoogleSans-Medium.ttf"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		09215223F9E17081EB72A9E1 /* Checks */ = {
+			isa = PBXGroup;
+			children = (
+				6DF97C367149D7D6AB797DC5 /* Google-Support.png */,
+			);
+			path = Checks;
+			sourceTree = "<group>";
+		};
+		1C46FEB65DD4A1458C59FA4F /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				54FD006FB81CD2614DC43596 /* Provider.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		2A948A37D5C758BE5419F306 /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				9B4ED41A04C2AC0C17A76AFF /* NoyroWidgets.swift */,
+				C95BD277BF16D8816F5B174B /* PrivacyInfo.xcprivacy */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		42E5F34CE185C459366D214E /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4ACFA290284DF9BFA4B16D67 /* AppRoute.swift */,
+				1A7BCF57A058103B34A2C0C0 /* Assets.xcassets */,
+				605F91A15A01FE832D66DA7C /* Categories.swift */,
+				87E729720555203B7EC437DB /* Components.swift */,
+				DE3031BD81792A8F7D517881 /* Editor.swift */,
+				28C64CE17DDD4D885B658700 /* FocusView.swift */,
+				777A75C1A9E2D210B898FE0B /* IdentityLogin.swift */,
+				A89568840F52927466E37D34 /* InboxView.swift */,
+				2EC8B7A79620E5009A6D4F4E /* LegalLinks.swift */,
+				E8FDE93EC5EF76F9511210E5 /* LocalVault.swift */,
+				8A1B3FD24EBAE8F90B9FD301 /* NOYRO.swift */,
+				81CB025B8EE84928E5A5AB0C /* NoyroStore.swift */,
+				42C510412C04E96760A38C5E /* PremiumView.swift */,
+				0D2DD54C68017E3F83A75396 /* PrivacyInfo.xcprivacy */,
+				6EAB42D6883E8AF56F0476B7 /* Schedule.swift */,
+				59F86759B5DF1763A101887F /* SettingsView.swift */,
+				4C608E0A3D994747E63B381E /* Shortcuts.swift */,
+				0B958578A1DB5C85ADCB9441 /* TodayView.swift */,
+				FB563FFA37523D91F3AA78CB /* Cloud */,
+				AB9545D32606C9BDA2F6A28D /* Fonts */,
+				5FF90FD883C840D9F4B0519C /* Services */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		5FF90FD883C840D9F4B0519C /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				92ED8A037F317236C8D60AA0 /* PurchaseStore.swift */,
+				6D06DF3889BB782095FA316A /* ReminderService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		6850656AFD7E15DBBBD56552 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				1699EA73A108DAAFA3440FB5 /* NoyroTests.swift */,
+				98B3EE1AC4B65E77CD6048CA /* ReviewTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		6B0F6859A1B111EC7BD0CC43 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				A07D7A221EFC3F2DC1A7BEE0 /* Design.swift */,
+				2ECB9EEA4BDA15942EF6ED72 /* Plan.swift */,
+				60247C1B17A98CF3E356F517 /* WidgetSnapshot.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		81EA6FE975324A6720CFC0FE = {
+			isa = PBXGroup;
+			children = (
+				C15084411D7756A7EBAB2D68 /* NOYRO.storekit */,
+				D48D857B7A094BA41A50D68F /* README.md */,
+				42E5F34CE185C459366D214E /* App */,
+				FD6DF4BE027E0A9A011A8D8B /* Brand */,
+				1C46FEB65DD4A1458C59FA4F /* Config */,
+				B7CD179F9D4A4BE32182B58E /* Docs */,
+				6B0F6859A1B111EC7BD0CC43 /* Shared */,
+				6850656AFD7E15DBBBD56552 /* Tests */,
+				2A948A37D5C758BE5419F306 /* Widgets */,
+				E44A8793500EBD28E81913D1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AB9545D32606C9BDA2F6A28D /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				FDC8860CF239EB17794DB768 /* GoogleSans-Medium.ttf */,
+				9A050E94B2BDA22AB4499AE7 /* GoogleSans-OFL.txt */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		B7CD179F9D4A4BE32182B58E /* Docs */ = {
+			isa = PBXGroup;
+			children = (
+				A4A3C9C12FBE3A41A6546F0B /* Backend.md */,
+				9A31E08D64F6175CAF2B2C1F /* Design.md */,
+				9B9A2BB61822B9C9297EF2E7 /* References.md */,
+				DED8911982FDC4F64EEC33BD /* Review.md */,
+				4F36C86F7B86B43128286AF0 /* Services.md */,
+				09215223F9E17081EB72A9E1 /* Checks */,
+			);
+			path = Docs;
+			sourceTree = "<group>";
+		};
+		E44A8793500EBD28E81913D1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				51943B24D0973D6487B74F0B /* NOYRO.app */,
+				AA574F2C63AE1C491AF5A67D /* NoyroTests.xctest */,
+				1CCA8CF20DEB49BABC220D28 /* NoyroWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FB563FFA37523D91F3AA78CB /* Cloud */ = {
+			isa = PBXGroup;
+			children = (
+				345775FE7062C53E85DA3993 /* CloudAPI.swift */,
+				6F5A7150C6D873B9F760C528 /* CloudKeychain.swift */,
+				6241875A56FE374282664DBA /* CloudService.swift */,
+				115974E9FA52981E3884E092 /* SupabaseProject.swift */,
+			);
+			path = Cloud;
+			sourceTree = "<group>";
+		};
+		FD6DF4BE027E0A9A011A8D8B /* Brand */ = {
+			isa = PBXGroup;
+			children = (
+				6A0C8DA2DEDAEFA9EE300431 /* Icon.svg */,
+				7EA8C6D854D091B3D77BC1EB /* Logo.svg */,
+			);
+			path = Brand;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4BE9D056050177635C37C8F8 /* NOYRO */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 35A4434CE9360A6AF856EAAC /* Build configuration list for PBXNativeTarget "NOYRO" */;
+			buildPhases = (
+				77498D2DF90F61A425249F6D /* Sources */,
+				97D3D293C1630BAFC1FC292F /* Resources */,
+				62B0DAABF0ED9776D81F6648 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				194F3C432C53B9DAAE9908C9 /* PBXTargetDependency */,
+			);
+			name = NOYRO;
+			packageProductDependencies = (
+			);
+			productName = NOYRO;
+			productReference = 51943B24D0973D6487B74F0B /* NOYRO.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AAF709AA68798822D0FF9AD0 /* NoyroWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2DA8190879E1B162FD05F6B1 /* Build configuration list for PBXNativeTarget "NoyroWidgets" */;
+			buildPhases = (
+				9CC7308B62301EA3486B75CC /* Sources */,
+				5CA70312F8920BEBB84A237D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NoyroWidgets;
+			packageProductDependencies = (
+			);
+			productName = NoyroWidgets;
+			productReference = 1CCA8CF20DEB49BABC220D28 /* NoyroWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		AE74A64AA5612421B448B7B3 /* NoyroTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 04E97638AB6BBDF2213F90D1 /* Build configuration list for PBXNativeTarget "NoyroTests" */;
+			buildPhases = (
+				F7C47E856D1FC3CFCFBEF921 /* Sources */,
+				91D96CC45277AE5F418C892C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				79371FC32ED1059A760802AD /* PBXTargetDependency */,
+			);
+			name = NoyroTests;
+			packageProductDependencies = (
+			);
+			productName = NoyroTests;
+			productReference = AA574F2C63AE1C491AF5A67D /* NoyroTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0C5FD2E6EC40DE4491856419 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					4BE9D056050177635C37C8F8 = {
+						ProvisioningStyle = Automatic;
+					};
+					AAF709AA68798822D0FF9AD0 = {
+						ProvisioningStyle = Automatic;
+					};
+					AE74A64AA5612421B448B7B3 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = C4E5E18179E1617B0C14AF8A /* Build configuration list for PBXProject "NOYRO" */;
+			developmentRegion = de;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				de,
+			);
+			mainGroup = 81EA6FE975324A6720CFC0FE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E44A8793500EBD28E81913D1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4BE9D056050177635C37C8F8 /* NOYRO */,
+				AAF709AA68798822D0FF9AD0 /* NoyroWidgets */,
+				AE74A64AA5612421B448B7B3 /* NoyroTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5CA70312F8920BEBB84A237D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6A866C65316D92CDB109FD7F /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91D96CC45277AE5F418C892C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D3794125720B73191BC6D0F7 /* NOYRO.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		97D3D293C1630BAFC1FC292F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6407EC7A9824B19D5F8CE406 /* Assets.xcassets in Resources */,
+				1168DF8F534119C957E960D2 /* GoogleSans-Medium.ttf in Resources */,
+				92AF7D1890E1AE7997624C48 /* GoogleSans-OFL.txt in Resources */,
+				D027ECF336586AC177740D2A /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		77498D2DF90F61A425249F6D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ACBEB7378EBB1B824A7EC514 /* AppRoute.swift in Sources */,
+				4C5D3A5AA4823C87ED7AC0D8 /* Categories.swift in Sources */,
+				76A37C3F3EFC60D2F405A627 /* CloudAPI.swift in Sources */,
+				B5A3C55F38D660FF2E4AA0D3 /* CloudKeychain.swift in Sources */,
+				2E932915EAF4D0D15665E911 /* CloudService.swift in Sources */,
+				FBE5FECDBBBB6A0BBA28A741 /* Components.swift in Sources */,
+				26E6EA92A2CF36C5C153D8D2 /* Design.swift in Sources */,
+				620700128EF0DDBC72CFD167 /* Editor.swift in Sources */,
+				86DDAF009BCF8F7CEE1261F2 /* FocusView.swift in Sources */,
+				1D08A91F01D5971810650F6B /* IdentityLogin.swift in Sources */,
+				6E5E390ED239835ACA7145B6 /* InboxView.swift in Sources */,
+				FF41A82907FA653C498D2458 /* LegalLinks.swift in Sources */,
+				A16D4ED16CCF3695AA6F0BFB /* LocalVault.swift in Sources */,
+				1F10F99D024BC235CCF563C8 /* NOYRO.swift in Sources */,
+				34A96FF5673C82F1A5CA730E /* NoyroStore.swift in Sources */,
+				B906A5CB22D62E483CCE3A7A /* Plan.swift in Sources */,
+				DD4399F6474CABB3F90FDF52 /* PremiumView.swift in Sources */,
+				A9FF885C24362DDFAEB6F086 /* PurchaseStore.swift in Sources */,
+				7B36504A42FFCDC0209E8A5C /* ReminderService.swift in Sources */,
+				9AC6572B2B8860C87B20F410 /* Schedule.swift in Sources */,
+				00B16984A3C0F721FEF9105D /* SettingsView.swift in Sources */,
+				36BC19C8B26C56A9F7BC4AEB /* Shortcuts.swift in Sources */,
+				DAE0FA36F22D24D31D1E65EB /* SupabaseProject.swift in Sources */,
+				80860F7E4987A44C8DF975B2 /* TodayView.swift in Sources */,
+				1ECF8FA7FA8D88412E137CB4 /* WidgetSnapshot.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9CC7308B62301EA3486B75CC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D91D71D4BE96F7776242AA78 /* Design.swift in Sources */,
+				B593C57278C555FD45FA3DE3 /* NoyroWidgets.swift in Sources */,
+				0C018B0F210FCECE26F14A2C /* Plan.swift in Sources */,
+				C19C1A9B9265225104027946 /* WidgetSnapshot.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7C47E856D1FC3CFCFBEF921 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F4AB668F3600077A89854B80 /* NoyroTests.swift in Sources */,
+				AFFE0CC5DB04FE65A2773A0F /* ReviewTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		194F3C432C53B9DAAE9908C9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AAF709AA68798822D0FF9AD0 /* NoyroWidgets */;
+			targetProxy = 874660063BE0F3A3E8AE9A48 /* PBXContainerItemProxy */;
+		};
+		79371FC32ED1059A760802AD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4BE9D056050177635C37C8F8 /* NOYRO */;
+			targetProxy = 01105DED97A697E3DB65439A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0A46ACBA762FAEEF52294111 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = de.noyro.focus.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NOYRO.app/NOYRO";
+			};
+			name = Debug;
+		};
+		6E3EA4E793039E81F235039C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = de.noyro.focus.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NOYRO.app/NOYRO";
+			};
+			name = Release;
+		};
+		7A20049BCA164213E26853EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 54FD006FB81CD2614DC43596 /* Provider.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Config/App.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = de.noyro.focus;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7B461267ECA04576C371E1FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7F34DC72B6644DFE347C6295 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C323A09560B796379DF73159 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/Widgets.entitlements;
+				INFOPLIST_FILE = Config/Widgets.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = de.noyro.focus.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D2EC79F4BE859446A95B63BE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 54FD006FB81CD2614DC43596 /* Provider.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Config/App.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = de.noyro.focus;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EF95FD11A62398A0DCB7054D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/Widgets.entitlements;
+				INFOPLIST_FILE = Config/Widgets.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = de.noyro.focus.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		04E97638AB6BBDF2213F90D1 /* Build configuration list for PBXNativeTarget "NoyroTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0A46ACBA762FAEEF52294111 /* Debug */,
+				6E3EA4E793039E81F235039C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		2DA8190879E1B162FD05F6B1 /* Build configuration list for PBXNativeTarget "NoyroWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C323A09560B796379DF73159 /* Debug */,
+				EF95FD11A62398A0DCB7054D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		35A4434CE9360A6AF856EAAC /* Build configuration list for PBXNativeTarget "NOYRO" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D2EC79F4BE859446A95B63BE /* Debug */,
+				7A20049BCA164213E26853EE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C4E5E18179E1617B0C14AF8A /* Build configuration list for PBXProject "NOYRO" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7B461267ECA04576C371E1FD /* Debug */,
+				7F34DC72B6644DFE347C6295 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0C5FD2E6EC40DE4491856419 /* Project object */;
+}

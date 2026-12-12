@@ -1,0 +1,25 @@
+.DS_Store
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.env
+.env.*
+supabase/.temp/
+supabase/.branches/
+*.xcresult
+.build/
+
+# Local contact details, website drafts and signing credentials
+Config/*.local.xcconfig
+/Website/
+*.mobileprovision
+*.p8
+*.p12
+*.pem
+*.key
+*.xcarchive
+*.ipa
+*.log
+
+# Local Shopify planning materials
+/Commerce/

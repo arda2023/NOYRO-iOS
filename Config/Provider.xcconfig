@@ -1,0 +1,2 @@
+// Optional local provider details for privacy and legal screens.
+#include? "Provider.local.xcconfig"
